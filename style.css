@@ -1,0 +1,577 @@
+
+/* =====================================
+   CAR AUTOS - COMPLETE WEBSITE CSS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #090909;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+:root {
+    --gold: #d4af37;
+    --black: #090909;
+    --dark: #151515;
+    --white: #ffffff;
+    --grey: #aaaaaa;
+}
+
+/* =====================================
+   HEADER AND NAVIGATION
+===================================== */
+
+header {
+    width: 100%;
+    background: #080808;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    max-width: 1250px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+#menuToggle {
+    display: none;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 580px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(0,0,0,.72), rgba(0,0,0,.82)),
+        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    color: #dddddd;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.btn,
+.hero-btn {
+    display: inline-block;
+    padding: 14px 27px;
+    background: var(--gold);
+    color: #080808;
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.btn:hover,
+.hero-btn:hover {
+    background: transparent;
+    color: var(--gold);
+}
+
+/* =====================================
+   GENERAL SECTIONS
+===================================== */
+
+section {
+    padding: 75px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: var(--grey);
+}
+
+/* =====================================
+   CAR SEARCH AND FILTER
+===================================== */
+
+.car-controls {
+    max-width: 1100px;
+    margin: 0 auto 35px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.car-controls input,
+.car-controls select {
+    flex: 1;
+    min-width: 200px;
+    padding: 14px;
+    background: #171717;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    outline: none;
+}
+
+.car-controls input:focus,
+.car-controls select:focus {
+    border-color: var(--gold);
+}
+
+/* =====================================
+   VEHICLE GRID
+===================================== */
+
+.cars-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* =====================================
+   VEHICLE CARDS
+===================================== */
+
+.car-card {
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: transform .3s, border-color .3s;
+}
+
+.car-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+}
+
+.vehicle-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    background: #181818;
+}
+
+.car-info {
+    padding: 20px;
+}
+
+.car-info h3 {
+    color: var(--gold);
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.car-info p {
+    color: #cccccc;
+    margin-bottom: 7px;
+    font-size: 14px;
+}
+
+/* =====================================
+   DOLLAR PRICES
+===================================== */
+
+.car-price {
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: 900;
+    margin: 17px 0;
+}
+
+/* =====================================
+   VIEW DETAILS BUTTON
+===================================== */
+
+.details-btn {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 12px;
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.details-btn:hover {
+    background: var(--gold);
+    color: #080808;
+}
+
+/* =====================================
+   WHATSAPP ENQUIRY BUTTON
+===================================== */
+
+.whatsapp-btn {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    text-align: center;
+    background: #168b49;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.whatsapp-btn:hover {
+    background: #0d6936;
+}
+
+/* =====================================
+   NO RESULTS MESSAGE
+===================================== */
+
+#noResults {
+    display: none;
+    text-align: center;
+    color: var(--grey);
+    padding: 35px;
+}
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+#about {
+    background: #111111;
+}
+
+#about h2 {
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+#about p {
+    color: #cccccc;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+/* =====================================
+   WHY CHOOSE US
+===================================== */
+
+.why-us {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.why-card {
+    padding: 30px;
+    background: #151515;
+    border: 1px solid #333;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.why-card h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+#contact {
+    background: #111111;
+}
+
+#contactForm {
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 15px;
+    background: #1a1a1a;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 5px;
+    font-family: inherit;
+    outline: none;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    border-color: var(--gold);
+}
+
+#contactForm textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+#contactForm button {
+    padding: 15px;
+    background: var(--gold);
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* =====================================
+   VEHICLE DETAILS MODAL
+===================================== */
+
+#carModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: rgba(0, 0, 0, .85);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-content {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow-y: auto;
+    background: #171717;
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.modal-content h2 {
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    margin: 10px 0;
+    color: #ddd;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #050505;
+    border-top: 1px solid #333;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+/* =====================================
+   FLOATING WHATSAPP BUTTON
+===================================== */
+
+.floating-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1500;
+    background: #25D366;
+    color: white;
+    padding: 15px 21px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 5px 20px rgba(0,0,0,.4);
+    transition: .3s;
+}
+
+.floating-whatsapp:hover {
+    background: #128C7E;
+    transform: scale(1.06);
+}
+
+/* =====================================
+   RESPONSIVE TABLETS
+===================================== */
+
+@media (max-width: 950px) {
+
+    .cars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .why-us {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =====================================
+   RESPONSIVE MOBILE
+===================================== */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    #menuToggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: #080808;
+        border-bottom: 1px solid var(--gold);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 75px 6%;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 55px 5%;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .cars-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .why-us {
+        grid-template-columns: 1fr;
+    }
+
+    .car-controls {
+        flex-direction: column;
+    }
+
+    .car-controls input,
+    .car-controls select {
+        width: 100%;
+    }
+
+    .floating-whatsapp {
+        bottom: 15px;
+        right: 15px;
+        padding: 13px 17px;
+    }
+}
